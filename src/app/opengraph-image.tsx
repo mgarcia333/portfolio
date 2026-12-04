@@ -3,7 +3,7 @@ import { loadOgFonts } from "@/lib/og-font";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Moisés García — Full-Stack Software Developer";
+export const alt = "Moisés García — Full-Stack Developer · Cybersecurity Operator";
 
 export default async function OpengraphImage() {
   const { fonts, family } = await loadOgFonts();
@@ -44,7 +44,7 @@ export default async function OpengraphImage() {
         </div>
 
         <div style={{ display: "flex", fontSize: 30, fontWeight: 400, color: "#4a4556" }}>
-          Desarrollador full-stack · Barcelona
+          Desarrollador full-stack · Cybersecurity Operator · Barcelona
         </div>
       </div>
     ),

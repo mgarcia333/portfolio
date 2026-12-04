@@ -4,7 +4,7 @@ import { buildProjects, profileShared, socials, stackItemsByCategory } from "./s
 export const contentEn: SiteContent = {
   profile: {
     ...profileShared,
-    role: "Full-stack developer",
+    role: "Full-stack developer · Cybersecurity Operator",
   },
   nav: [
     { label: "Work", href: "/work" },
@@ -34,21 +34,21 @@ export const contentEn: SiteContent = {
   hero: {
     statement: "Complete websites,\n*from interface*\n*to server.*",
     tagline:
-      "I build the interface (Vue, React), the services running behind it (Node, PHP, Java) and the infrastructure it's deployed on, which I also manage myself.",
+      "Full-stack development on a cybersecurity platform, XDRNet. Interfaces and services with JavaScript, Next.js, Vue and Node, plus PHP and Java.",
     ctaWork: "See my work",
     ctaContact: "Email me",
   },
   about: {
     title: "About me",
     bio: [
-      "I'm Moisés and I work from Barcelona. I'm at Seven Sector Technologies now, and before that I was at Reset Soluciones. I work across every layer: interfaces in Vue and React, and services in Node, PHP and Java underneath.",
-      "I have the DAW and DAM Higher Degree. My own projects run in Docker on an Oracle Cloud server with Cloudflare in front. I care as much about how a product looks as about how it ships and scales.",
+      "I'm Moisés, from L'Hospitalet de Llobregat, Barcelona. I work as a full-stack developer and Cybersecurity Operator at Seven Sector Technologies, where I help build XDRNet, a cybersecurity platform.",
+      "I hold Higher Technician degrees in Web and Multiplatform Application Development. I've also built websites and apps for private clients, along with several projects of my own.",
     ],
     facts: [
       { label: "Based in", value: "Barcelona, ES" },
       { label: "Now", value: "Seven Sector Technologies" },
-      { label: "Before", value: "Reset Soluciones" },
-      { label: "Studies", value: "DAW + DAM Higher Degree" },
+      { label: "Studies", value: "DAW + DAM Higher Degrees" },
+      { label: "Languages", value: "Catalan and Spanish (native), English B1" },
     ],
     viewMore: "More about me",
   },
@@ -74,28 +74,36 @@ export const contentEn: SiteContent = {
     viewMore: "See the full experience",
     entries: [
       {
-        status: "Current",
+        period: "Jan 2026 – present",
         current: true,
         org: "Seven Sector Technologies",
-        role: "Software developer",
-        description:
-          "I build and maintain whole web platforms: the interface, the APIs and the infrastructure they run on.",
+        role: "Full-stack developer · Cybersecurity Operator",
+        place: "Glòries, Barcelona",
+        description: "Full-stack development of XDRNet, a cybersecurity platform.",
       },
       {
-        status: "Previous",
+        period: "May – Jul 2025",
         current: false,
         org: "Reset Soluciones",
-        role: "Software developer",
-        description:
-          "I developed web and multiplatform applications and took part in the whole cycle, from development to delivery.",
+        role: "Programming intern",
+        place: "Sarrià, Barcelona",
+        description: "Design and development of custom websites, working with clients.",
       },
       {
-        status: "Education",
+        period: "Jul 2024 – May 2025",
         current: false,
-        org: "Higher Degree · DAW & DAM",
-        role: "Web & Multiplatform Application Development",
-        description:
-          "Formal training in web applications (DAW) and in multiplatform and mobile applications (DAM).",
+        org: "Milenium Control Center",
+        role: "Web developer and automation technician",
+        place: "Seville · remote",
+        description: "In charge of the company website and of apps to automate internal processes.",
+      },
+      {
+        period: "Jun 2023 – Apr 2024",
+        current: false,
+        org: "Volkswagen Carhaus",
+        role: "Vehicle maintenance and repair technician",
+        place: "Sant Boi de Llobregat · dual vocational training",
+        description: "Diagnostics of vehicle electronic systems.",
       },
     ],
   },
@@ -183,37 +191,37 @@ export const contentEn: SiteContent = {
   aboutPage: {
     metaTitle: "About — Moisés García",
     metaDescription:
-      "Full-stack developer in Barcelona: Vue and React interfaces, Node, PHP and Java services, and my own infrastructure on Docker, Oracle Cloud and Cloudflare.",
+      "Full-stack developer and Cybersecurity Operator in Barcelona. JavaScript, Next.js, Node.js, Vue, PHP and Java.",
     backHome: "Back home",
     title: "About me",
     intro: [
-      "I'm Moisés and I work from Barcelona. I'm at Seven Sector Technologies now, and before that I was at Reset Soluciones. I work across every layer: interfaces in Vue and React, and services in Node, PHP and Java underneath.",
-      "I have the DAW and DAM Higher Degree. My own projects run in Docker on an Oracle Cloud server with Cloudflare in front. I care as much about how a product looks as about how it ships and scales.",
+      "I'm Moisés, from L'Hospitalet de Llobregat, Barcelona. I work as a full-stack developer and Cybersecurity Operator at Seven Sector Technologies, where I help build XDRNet, a cybersecurity platform.",
+      "I hold Higher Technician degrees in Web and Multiplatform Application Development. I've also built websites and apps for private clients, along with several projects of my own.",
       "I'd rather understand the whole problem before writing the first line. That's why I'm just as comfortable in the interface, the API and the server behind them: seeing the full system helps me find bugs fast, instead of treating each layer as a black box.",
     ],
     principles: [
       {
         heading: "Understand the whole path",
-        body: "From the moment someone clicks to the moment the server answers. I deploy and maintain the infrastructure myself (Docker on Oracle Cloud, with Cloudflare in front), so when something breaks I know where to start looking.",
+        body: "From the moment someone clicks to the moment the server answers: interface, API, database and deployment. Seeing the whole system helps find bugs sooner.",
       },
       {
         heading: "The problem picks the tool",
-        body: "I use Vue, React, Node, PHP and Java depending on what each project asks for. Problem first, tool second.",
+        body: "JavaScript, Next.js, Vue, Node, PHP or Java, depending on what each project asks for. Problem first, tool second.",
       },
       {
         heading: "What you see is running",
-        body: "The projects in the Work section are published and running right now, on the same infrastructure I use for the rest of my work.",
+        body: "The projects in the Work section are published and running right now.",
       },
     ],
     education: {
       heading: "Education",
-      body: "Higher Degree in Web Application Development (DAW) and in Multiplatform Application Development (DAM). It covers both the web and desktop and mobile apps, and it's the base of how I work across every layer.",
+      body: "Higher Degree in Web Application Development (2025 – 2026) · Higher Degree in Multiplatform Application Development (2023 – 2025) · Intermediate Degree in Vehicle Maintenance and Repair (2021 – 2023).",
     },
   },
   stackPage: {
     metaTitle: "Stack — Moisés García",
     metaDescription:
-      "Technologies I work with every day, from interface to infrastructure: Vue, React, Node, PHP, Java, Docker, Oracle Cloud and Cloudflare.",
+      "Technologies I work with: Next.js, Vue, Node.js, PHP, Java, MySQL, PostgreSQL, MongoDB, Docker, Cloudflare and Google Cloud.",
     backHome: "Back home",
     title: "What I work with",
     description: "What I use at each layer, from the screen to the server, and why.",
@@ -223,7 +231,7 @@ export const contentEn: SiteContent = {
         label: "Frontend",
         items: stackItemsByCategory.frontend,
         description:
-          "Where the user experience lives. Vue and React for the interface; Tailwind and Framer Motion to give it shape and movement.",
+          "Where the user experience lives. Next.js, React and Vue for the interface, with Vuetify or Tailwind to give it shape, and WordPress when a project calls for it.",
       },
       {
         id: "databases",
@@ -237,14 +245,14 @@ export const contentEn: SiteContent = {
         label: "Infra & DevOps",
         items: stackItemsByCategory.infra,
         description:
-          "I run my own infrastructure: Docker containers on Oracle Cloud, with Cloudflare in front for CDN and security. That's where the projects in Work are deployed.",
+          "Docker for containers, and Cloudflare and Google Cloud for deployment.",
       },
       {
         id: "backend",
         label: "Backend",
         items: stackItemsByCategory.backend,
         description:
-          "Node, PHP and Java for server logic and APIs. Sockets when something needs to be real time.",
+          "Node, PHP and Java for server logic and REST APIs. Sockets when something needs to be real time.",
       },
       {
         id: "tools",
@@ -258,52 +266,89 @@ export const contentEn: SiteContent = {
   experiencePage: {
     metaTitle: "Experience — Moisés García",
     metaDescription:
-      "Experience of Moisés García as a full-stack developer, from DAW and DAM training to his current job at Seven Sector Technologies.",
+      "Experience and education of Moisés García, full-stack developer and Cybersecurity Operator at Seven Sector Technologies.",
     backHome: "Back home",
     title: "Full experience",
-    description: "Every stage, with the role and the technologies I used.",
+    description: "Where I've worked, what I did there and where I trained.",
     entries: [
       {
-        status: "Current",
+        period: "Jan 2026 – present",
         current: true,
         org: "Seven Sector Technologies",
-        role: "Software developer",
-        description:
-          "I build and maintain whole web platforms: the interface, the APIs and the infrastructure they run on.",
+        role: "Full-stack developer · Cybersecurity Operator",
+        place: "Glòries, Barcelona",
+        description: "Full-stack development of XDRNet, a cybersecurity platform.",
         highlights: [
-          "I build and maintain web platforms, from the interface to the API.",
-          "I handle the deployment and infrastructure of the projects, without a separate DevOps team.",
-          "I work directly with the production stack: Docker on Oracle Cloud, behind Cloudflare.",
+          "Full-stack development of the XDRNet dashboard, a cybersecurity platform.",
+          "Design and implementation of new features for the platform.",
+          "Custom internal tools for the team.",
         ],
-        stack: ["Vue.js", "Node.js", "Docker", "Oracle Cloud", "Cloudflare"],
       },
       {
-        status: "Previous",
+        period: "May – Jul 2025",
         current: false,
         org: "Reset Soluciones",
-        role: "Software developer",
-        description:
-          "I developed web and multiplatform applications and took part in the whole cycle, from development to delivery.",
+        role: "Programming intern",
+        place: "Sarrià, Barcelona",
+        description: "Design and development of custom websites, working with clients.",
         highlights: [
-          "I developed web and multiplatform applications from start to finish.",
-          "I took part in the whole delivery cycle, from development to production.",
+          "Designed and developed custom websites for the company.",
+          "Worked with clients to identify needs and propose solutions.",
+          "Planned tasks to deliver each project on time.",
         ],
-        stack: ["PHP", "JavaScript", "MySQL"],
       },
       {
-        status: "Education",
+        period: "Jul 2024 – May 2025",
         current: false,
-        org: "Higher Degree · DAW & DAM",
-        role: "Web & Multiplatform Application Development",
-        description:
-          "Formal training in web applications (DAW) and in multiplatform and mobile applications (DAM).",
+        org: "Milenium Control Center",
+        role: "Web developer and automation technician",
+        place: "Seville · remote",
+        description: "In charge of the company website and of apps to automate internal processes.",
         highlights: [
-          "Formal training in web application development (DAW).",
-          "Formal training in multiplatform and mobile application development (DAM).",
+          "In charge of the company website: development and maintenance.",
+          "Built applications to automate internal processes.",
+          "Worked remotely for the whole period, organising my own tasks.",
         ],
-        stack: ["HTML", "CSS", "Java", "Android Studio"],
+      },
+      {
+        period: "Jun 2023 – Apr 2024",
+        current: false,
+        org: "Volkswagen Carhaus",
+        role: "Vehicle maintenance and repair technician",
+        place: "Sant Boi de Llobregat · dual vocational training",
+        description: "Diagnostics of vehicle electronic systems.",
+        highlights: [
+          "Diagnosed and fixed faults in the vehicle's electronic operating systems.",
+          "Teamwork to meet delivery deadlines with quality results.",
+        ],
       },
     ],
+    education: {
+      heading: "Education",
+      entries: [
+        {
+          period: "2025 – 2026",
+          current: false,
+          org: "Institut Pedralbes",
+          role: "Higher Degree in Web Application Development",
+          place: "Barcelona",
+        },
+        {
+          period: "2023 – 2025",
+          current: false,
+          org: "Escola del Treball & Pedralbes",
+          role: "Higher Degree in Multiplatform Application Development",
+          place: "Institut Escola del Treball (1st year) and Institut Pedralbes (2nd year), Barcelona",
+        },
+        {
+          period: "2021 – 2023",
+          current: false,
+          org: "Salesians Sant Vicenç dels Horts",
+          role: "Intermediate Degree in Vehicle Maintenance and Repair",
+          place: "Sant Vicenç dels Horts",
+        },
+      ],
+    },
   },
   contactPage: {
     metaTitle: "Contact — Moisés García",
@@ -363,9 +408,9 @@ export const contentEn: SiteContent = {
     cta: "Back home",
   },
   seo: {
-    title: "Moisés García — Full-stack developer in Barcelona",
+    title: "Moisés García — Full-stack developer · Cybersecurity Operator",
     description:
-      "Portfolio of Moisés García, a full-stack developer in Barcelona. Interfaces in Vue and React, services in Node, PHP and Java, and self-managed infrastructure.",
+      "Portfolio of Moisés García, full-stack developer and Cybersecurity Operator in Barcelona. JavaScript, Next.js, Node.js, Vue, PHP and Java.",
   },
   footer: {
     note: "Made in Barcelona with Next.js and Tailwind. Deployed on Cloudflare.",

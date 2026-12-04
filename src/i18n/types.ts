@@ -15,11 +15,12 @@ export interface StackCategory {
 }
 
 export interface ExperienceEntry {
-  status: string;
+  period: string;
   current: boolean;
   org: string;
   role: string;
-  description: string;
+  place: string;
+  description?: string;
 }
 
 export type ProjectCategory = "client" | "webapp" | "unity" | "template";
@@ -155,7 +156,8 @@ export interface SiteContent {
     backHome: string;
     title: string;
     description: string;
-    entries: (ExperienceEntry & { highlights: string[]; stack: string[] })[];
+    entries: (ExperienceEntry & { highlights: string[] })[];
+    education: { heading: string; entries: ExperienceEntry[] };
   };
   contactPage: {
     metaTitle: string;

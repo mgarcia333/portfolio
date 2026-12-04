@@ -19,18 +19,19 @@ const names = (...list: string[]): StackItem[] => list.map((name) => ({ name }))
 
 export const stackItemsByCategory: Record<string, StackItem[]> = {
   frontend: names(
+    "Next.js",
+    "React",
     "Vue.js",
     "Vuetify",
-    "React",
     "Tailwind CSS",
-    "Framer Motion",
+    "WordPress",
     "JavaScript",
     "HTML",
     "CSS"
   ),
-  databases: names("MongoDB", "MySQL", "PostgreSQL"),
-  infra: names("Docker", "Oracle Cloud", "Cloudflare"),
-  backend: names("Node.js", "PHP", "Laravel", "Java", "Sockets"),
+  databases: names("MySQL", "PostgreSQL", "MongoDB"),
+  infra: names("Docker", "Cloudflare", "Google Cloud"),
+  backend: names("Node.js", "PHP", "Java", "REST APIs", "Sockets"),
   tools: names("Git", "Android Studio", "Unity"),
 };
 

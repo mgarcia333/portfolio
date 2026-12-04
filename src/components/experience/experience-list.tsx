@@ -1,7 +1,7 @@
 import type { ExperienceEntry } from "@/i18n";
 import { cn } from "@/lib/utils";
 
-type Entry = ExperienceEntry & { highlights?: string[]; stack?: string[] };
+type Entry = ExperienceEntry & { highlights?: string[] };
 
 interface ExperienceListProps {
   entries: Entry[];
@@ -14,8 +14,8 @@ export function ExperienceList({ entries, headingAs: Heading = "h3" }: Experienc
     <ol className="border-t border-ink">
       {entries.map((entry) => (
         <li
-          key={entry.org}
-          className="grid gap-3 border-b border-line py-8 md:grid-cols-[8rem_minmax(0,1fr)] md:gap-8"
+          key={`${entry.org}-${entry.period}`}
+          className="grid gap-3 border-b border-line py-8 md:grid-cols-[9rem_minmax(0,1fr)] md:gap-8"
         >
           <p
             className={cn(
@@ -23,7 +23,7 @@ export function ExperienceList({ entries, headingAs: Heading = "h3" }: Experienc
               entry.current ? "text-ink" : "text-ink-muted"
             )}
           >
-            {entry.status}
+            {entry.period}
           </p>
 
           <div>
@@ -31,7 +31,10 @@ export function ExperienceList({ entries, headingAs: Heading = "h3" }: Experienc
               {entry.org}
             </Heading>
             <p className="mt-2 font-semibold text-accent">{entry.role}</p>
-            <p className="mt-3 max-w-xl text-pretty text-ink-soft">{entry.description}</p>
+            <p className="mt-1 text-sm text-ink-muted">{entry.place}</p>
+            {entry.description && !entry.highlights ? (
+              <p className="mt-3 max-w-xl text-pretty text-ink-soft">{entry.description}</p>
+            ) : null}
 
             {entry.highlights ? (
               <ul className="mt-5 max-w-xl space-y-2.5">
@@ -42,10 +45,6 @@ export function ExperienceList({ entries, headingAs: Heading = "h3" }: Experienc
                   </li>
                 ))}
               </ul>
-            ) : null}
-
-            {entry.stack ? (
-              <p className="mt-5 text-sm text-ink-muted">{entry.stack.join(" · ")}</p>
             ) : null}
           </div>
         </li>

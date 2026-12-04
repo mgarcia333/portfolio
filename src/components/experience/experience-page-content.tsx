@@ -17,6 +17,11 @@ export function ExperiencePageContent() {
           description={experiencePage.description}
         />
         <ExperienceList entries={experiencePage.entries} headingAs="h2" />
+
+        <h2 className="display mt-20 mb-8 text-[clamp(2rem,4vw,3rem)]">
+          {experiencePage.education.heading}
+        </h2>
+        <ExperienceList entries={experiencePage.education.entries} />
       </div>
     </main>
   );
