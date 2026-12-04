@@ -34,14 +34,14 @@ export const contentEn: SiteContent = {
   hero: {
     statement: "Complete websites,\n*from interface*\n*to server.*",
     tagline:
-      "Full-stack development on a cybersecurity platform, XDRNet. Interfaces and services with JavaScript, Next.js, Vue and Node, plus PHP and Java.",
+      "Full-stack development on XDRNet, cybersecurity platform. Interfaces and services with JavaScript, Next.js, Vue and Node, plus PHP and Java.",
     ctaWork: "See my work",
     ctaContact: "Email me",
   },
   about: {
     title: "About me",
     bio: [
-      "I'm Moisés, from L'Hospitalet de Llobregat, Barcelona. I work as a full-stack developer and Cybersecurity Operator at Seven Sector Technologies, where I help build XDRNet, a cybersecurity platform.",
+      "I work as a full-stack developer and Cybersecurity Operator at Seven Sector Technologies, where I help build XDRNet, cybersecurity platform.",
       "I hold Higher Technician degrees in Web and Multiplatform Application Development. I've also built websites and apps for private clients, along with several projects of my own.",
     ],
     facts: [
@@ -79,7 +79,7 @@ export const contentEn: SiteContent = {
         org: "Seven Sector Technologies",
         role: "Full-stack developer · Cybersecurity Operator",
         place: "Glòries, Barcelona",
-        description: "Full-stack development of XDRNet, a cybersecurity platform.",
+        description: "Full-stack development of XDRNet, cybersecurity platform.",
       },
       {
         period: "May – Jul 2025",
@@ -195,7 +195,7 @@ export const contentEn: SiteContent = {
     backHome: "Back home",
     title: "About me",
     intro: [
-      "I'm Moisés, from L'Hospitalet de Llobregat, Barcelona. I work as a full-stack developer and Cybersecurity Operator at Seven Sector Technologies, where I help build XDRNet, a cybersecurity platform.",
+      "I work as a full-stack developer and Cybersecurity Operator at Seven Sector Technologies, where I help build XDRNet, cybersecurity platform.",
       "I hold Higher Technician degrees in Web and Multiplatform Application Development. I've also built websites and apps for private clients, along with several projects of my own.",
       "I'd rather understand the whole problem before writing the first line. That's why I'm just as comfortable in the interface, the API and the server behind them: seeing the full system helps me find bugs fast, instead of treating each layer as a black box.",
     ],
@@ -277,9 +277,9 @@ export const contentEn: SiteContent = {
         org: "Seven Sector Technologies",
         role: "Full-stack developer · Cybersecurity Operator",
         place: "Glòries, Barcelona",
-        description: "Full-stack development of XDRNet, a cybersecurity platform.",
+        description: "Full-stack development of XDRNet, cybersecurity platform.",
         highlights: [
-          "Full-stack development of the XDRNet dashboard, a cybersecurity platform.",
+          "Full-stack development of the XDRNet dashboard, cybersecurity platform.",
           "Design and implementation of new features for the platform.",
           "Custom internal tools for the team.",
         ],

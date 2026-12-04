@@ -34,14 +34,14 @@ export const contentCa: SiteContent = {
   hero: {
     statement: "Webs completes,\n*de la interfície*\n*al servidor.*",
     tagline:
-      "Desenvolupament full-stack en una plataforma de ciberseguretat, XDRNet. Interfícies i serveis amb JavaScript, Next.js, Vue i Node, a més de PHP i Java.",
+      "Desenvolupament full-stack en XDRNet, plataforma de ciberseguretat. Interfícies i serveis amb JavaScript, Next.js, Vue i Node, a més de PHP i Java.",
     ctaWork: "Veure projectes",
     ctaContact: "Escriu-me",
   },
   about: {
     title: "Sobre mi",
     bio: [
-      "Sóc el Moisés, de L'Hospitalet de Llobregat, Barcelona. Treballo com a desenvolupador full-stack i Cybersecurity Operator a Seven Sector Technologies, on participo en el desenvolupament d'XDRNet, una plataforma de ciberseguretat.",
+      "Treballo com a desenvolupador full-stack i Cybersecurity Operator a Seven Sector Technologies, on participo en el desenvolupament d'XDRNet, plataforma de ciberseguretat.",
       "Sóc Tècnic Superior en Desenvolupament d'Aplicacions Web i Multiplataforma. També he desenvolupat webs i aplicacions per a clients particulars, a més de diversos projectes propis.",
     ],
     facts: [
@@ -79,7 +79,7 @@ export const contentCa: SiteContent = {
         org: "Seven Sector Technologies",
         role: "Desenvolupador full-stack · Cybersecurity Operator",
         place: "Glòries, Barcelona",
-        description: "Desenvolupament full-stack d'XDRNet, una plataforma de ciberseguretat.",
+        description: "Desenvolupament full-stack d'XDRNet, plataforma de ciberseguretat.",
       },
       {
         period: "maig – jul 2025",
@@ -195,7 +195,7 @@ export const contentCa: SiteContent = {
     backHome: "Tornar a l'inici",
     title: "Sobre mi",
     intro: [
-      "Sóc el Moisés, de L'Hospitalet de Llobregat, Barcelona. Treballo com a desenvolupador full-stack i Cybersecurity Operator a Seven Sector Technologies, on participo en el desenvolupament d'XDRNet, una plataforma de ciberseguretat.",
+      "Treballo com a desenvolupador full-stack i Cybersecurity Operator a Seven Sector Technologies, on participo en el desenvolupament d'XDRNet, plataforma de ciberseguretat.",
       "Sóc Tècnic Superior en Desenvolupament d'Aplicacions Web i Multiplataforma. També he desenvolupat webs i aplicacions per a clients particulars, a més de diversos projectes propis.",
       "Prefereixo entendre el problema sencer abans d'escriure la primera línia. Per això em moc igual de còmode entre la interfície, l'API i el servidor que les serveix: veure el sistema complet m'ajuda a trobar els errors ràpid, en lloc de tractar cada capa com una caixa negra.",
     ],
@@ -277,7 +277,7 @@ export const contentCa: SiteContent = {
         org: "Seven Sector Technologies",
         role: "Desenvolupador full-stack · Cybersecurity Operator",
         place: "Glòries, Barcelona",
-        description: "Desenvolupament full-stack d'XDRNet, una plataforma de ciberseguretat.",
+        description: "Desenvolupament full-stack d'XDRNet, plataforma de ciberseguretat.",
         highlights: [
           "Desenvolupament full-stack del dashboard XDRNet, plataforma de ciberseguretat.",
           "Disseny i implementació de noves funcionalitats per a la plataforma.",
