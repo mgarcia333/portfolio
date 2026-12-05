@@ -171,6 +171,11 @@ export const contentEn: SiteContent = {
         description:
           "A new-tab page for Chrome, your way: set your own background and image tiles that open your sites, and move and resize them by dragging. No accounts, no tracking.",
       },
+      updaboxd: {
+        title: "Updaboxd",
+        description:
+          "A Chrome extension for Letterboxd. Follow directors, actors and other crew members, get notified about their new films and upcoming releases, and see your diary as a calendar.",
+      },
       "chatbot-movies": {
         title: "CineRoulette",
         description:

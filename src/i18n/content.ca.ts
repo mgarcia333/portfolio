@@ -171,6 +171,11 @@ export const contentCa: SiteContent = {
         description:
           "Una pestanya nova per a Chrome a la teva mida: poses el teu propi fons i quadres amb imatge que obren les teves webs, i els col·loques i redimensiones arrossegant. Sense comptes ni rastreig.",
       },
+      updaboxd: {
+        title: "Updaboxd",
+        description:
+          "Una extensió de Chrome per a Letterboxd. Segueixes directors, actors i altres membres de l'equip, t'avisa de les seves pel·lícules noves i pròximes estrenes, i et deixa veure el teu diari en forma de calendari.",
+      },
       "chatbot-movies": {
         title: "CineRoulette",
         description:

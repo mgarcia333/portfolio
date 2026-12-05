@@ -101,6 +101,13 @@ export const projectsShared: Record<string, ProjectShared> = {
     preview: "/projects/mado.png",
     github: "https://github.com/mgarcia333/mado",
   },
+  updaboxd: {
+    category: "webapp",
+    stack: ["Chrome Extension", "Manifest V3", "JavaScript", "Nuxt"],
+    url: "https://updaboxd.mgarciap.workers.dev/",
+    preview: "/projects/updaboxd.webp",
+    github: "https://github.com/mgarcia333/updaboxd",
+  },
   "chatbot-movies": {
     category: "webapp",
     stack: ["Chatbot", "Cloudflare Workers"],

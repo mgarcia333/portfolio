@@ -171,6 +171,11 @@ export const contentEs: SiteContent = {
         description:
           "Una pestaña nueva para Chrome a tu medida: pones tu propio fondo y cuadros con imagen que abren tus webs, y los colocas y redimensionas arrastrando. Sin cuentas ni rastreo.",
       },
+      updaboxd: {
+        title: "Updaboxd",
+        description:
+          "Una extensión de Chrome para Letterboxd. Sigues a directores, actores y otros miembros del equipo, te avisa de sus películas nuevas y próximos estrenos, y te deja ver tu diario en forma de calendario.",
+      },
       "chatbot-movies": {
         title: "CineRoulette",
         description:
