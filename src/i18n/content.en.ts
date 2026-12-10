@@ -136,11 +136,6 @@ export const contentEn: SiteContent = {
       template: "Template",
     },
     projects: buildProjects({
-      terapiassandalo: {
-        title: "Sándalo Terapias",
-        description:
-          "Custom website for a natural therapy studio — massage, osteopathy, acupuncture and rituals — with online purchase of sessions and vouchers, gift cards and a back office for the business.",
-      },
       scenesbeats: {
         title: "ScenesBeats",
         description:

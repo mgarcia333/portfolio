@@ -136,11 +136,6 @@ export const contentEs: SiteContent = {
       template: "Plantilla",
     },
     projects: buildProjects({
-      terapiassandalo: {
-        title: "Sándalo Terapias",
-        description:
-          "Web a medida para un centro de terapias naturales — masajes, osteopatía, acupuntura y rituales — con compra online de sesiones y bonos, tarjeta regalo y panel propio para el negocio.",
-      },
       scenesbeats: {
         title: "ScenesBeats",
         description:

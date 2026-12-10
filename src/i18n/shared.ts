@@ -47,13 +47,6 @@ interface ProjectShared {
 // Order matters: it is the order shown on /work ("all") and, for the ones
 // flagged `featured`, the order of the six cards on the home page.
 export const projectsShared: Record<string, ProjectShared> = {
-  terapiassandalo: {
-    category: "client",
-    featured: true,
-    stack: ["Nuxt", "Stripe", "Cloudflare Workers"],
-    url: "https://terapiassandalo.com/",
-    preview: "/projects/terapiassandalo.png",
-  },
   scenesbeats: {
     category: "webapp",
     featured: true,
@@ -87,6 +80,7 @@ export const projectsShared: Record<string, ProjectShared> = {
   },
   "2kedit": {
     category: "webapp",
+    featured: true,
     stack: ["Video Editor", "Web App", "Cloudflare Workers"],
     url: "https://2kedit.mgarciap.workers.dev/",
     preview: "/projects/2kedit.png",
